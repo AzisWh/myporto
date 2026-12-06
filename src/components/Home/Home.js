@@ -33,8 +33,12 @@ function Home() {
               </h1>
 
               <p className="home-intro-copy">
-                Frontend engineer focused on web and mobile, with 3 years of
-                professional experience.
+                Frontend Engineer focused on building engaging web and mobile
+                applications. With 3 years of professional experience, I turn
+                product requirements and designs into responsive, intuitive
+                interfaces, and connect them to the services behind the scenes.
+                I enjoy collaborating with teams to solve practical problems and
+                make digital products easier to use.
               </p>
               <div className="home-typewriter">
                 <Type />
