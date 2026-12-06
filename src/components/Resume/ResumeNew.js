@@ -20,16 +20,13 @@ function ResumeNew() {
   return (
     <Container fluid className="resume-section home-resume-section" id="resume">
       <Container className="text-center">
-        <h1 className="project-heading">
-          <strong className="purple">Resume</strong>
+        <h1 className="project-heading mb-5">
+          <strong className="purple">My Resume</strong>
         </h1>
-        <p className="home-resume-summary">
-          Frontend engineer focused on web and mobile, with 3 years of
-          professional experience. Previous roles include Software Engineer
-          Intern at Azura Labs and CTO at INRAGA.
-        </p>
+        {/* <p className="home-resume-summary">Download My Cv</p> */}
         <Button variant="primary" href={mypdf} download>
-          <AiOutlineDownload />&nbsp;Download CV
+          <AiOutlineDownload />
+          &nbsp;Download CV
         </Button>
       </Container>
 
@@ -43,6 +40,13 @@ function ResumeNew() {
           <Page pageNumber={1} scale={width > 786 ? 0.9 : 0.45} />
         </Document>
       </Row>
+
+      <Container className="text-center">
+        <Button variant="primary" href={mypdf} download>
+          <AiOutlineDownload />
+          &nbsp;Download CV
+        </Button>
+      </Container>
     </Container>
   );
 }
