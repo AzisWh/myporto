@@ -19,6 +19,9 @@ import megamall from "../../Assets/Projects/megamall.jpeg";
 import inosustain from "../../Assets/Projects/inosustain.png";
 import ken from "../../Assets/Projects/ken.png";
 import fazzress from "../../Assets/Projects/fazzress.png";
+import mkm from "../../Assets/Projects/mkm.png";
+import liriq from "../../Assets/Projects/liriq.png";
+import zsmart from "../../Assets/Projects/zsmart.png";
 
 const ProffesionalProjectsData = [
   {
@@ -31,6 +34,52 @@ const ProffesionalProjectsData = [
       { name: "CodeIgniter 4", color: "success" },
       { name: "PostgreSQL", color: "info" },
     ],
+    category: "professional",
+    ghLink: "",
+    demoLink: "#",
+  },
+  {
+    imgPath: zsmart,
+    title: "Zurich Agent Pro Mobile",
+    description:
+      "Zurich Agent Pro Mobile is a cross-platform application that helps insurance agents manage leads, prepare insurance illustrations, and submit digital policy applications (SPAJ). The app includes dynamic forms, premium and rider calculations, document capture with OCR, and local data synchronization to support field workflows. Built with React Native, it also provides OTP, PIN, and biometric authentication.",
+    tags: [
+      { name: "React Native", color: "primary" },
+      { name: "TypeScript", color: "success" },
+      { name: "Offline Mode", color: "info" },
+      { name: "Sentry", color: "warning" },
+    ],
+    category: "professional",
+    ghLink: "",
+    demoLink: "#",
+  },
+  {
+    imgPath: mkm,
+    title: "MKM E-Delivey Note",
+    description:
+      "Developing a React Native mobile application for MKM's E-Delivery Note (E-DN) workflow. The app supports delivery note approvals, photo evidence, digital signatures, and real-time driver location tracking from dispatch through recipient confirmation. I work on integrating the app with MKM APIs and Firebase Realtime Database, while using Sentry to monitor production errors.",
+    tags: [
+      { name: "React Native", color: "primary" },
+      { name: "TypeScript", color: "secondary" },
+      { name: "Firebase", color: "info" },
+      { name: "Sentry", color: "warning" },
+    ],
+    category: "professional",
+    ghLink: "",
+    demoLink: "#",
+  },
+  {
+    imgPath: liriq,
+    title: "LIRIQ Mobile App",
+    description:
+      "Developing Liriq, a React Native and TypeScript inventory management app with RFID and barcode scanning. Building mobile workflows for MapTag and inbound/outbound jobs, including item verification, tag remapping, and Work Queue integration. Also improving offline data handling and synchronization for field operations.",
+    tags: [
+      { name: "React Native", color: "primary" },
+      { name: "C72 Device", color: "info" },
+      { name: "TypeScript", color: "secondary" },
+      { name: "Offline Mode", color: "warning" },
+    ],
+    category: "professional",
     ghLink: "",
     demoLink: "#",
   },
@@ -43,6 +92,7 @@ const WebsiteProjectsData = [
       "Developed the frontend of Fazzress, an AI-powered customer service agent platform for businesses in Indonesia that manages the entire customer journey from initial chat to payment | Built and maintained admin and client dashboards using React.js (Vite) with clean architecture, reusable components, and custom hooks | Integrated multiple microservices (AI, chat, admin, billing) to enable real-time responses, automated follow-ups, and seamless in-chat transactions | Focused on delivering efficient, consistent, and scalable user experiences across the platform.",
     tags: [{ name: "ReactJs", color: "primary" }],
     ghLink: "",
+    category: "freelance",
     demoLink: "#",
   },
   {
@@ -54,6 +104,7 @@ const WebsiteProjectsData = [
       { name: "ReactJs", color: "primary" },
       { name: "Laravel", color: "success" },
     ],
+    category: "freelance",
     ghLink: "",
     demoLink: "#",
   },
@@ -81,6 +132,7 @@ const WebsiteProjectsData = [
       { name: "ExpressJs", color: "success" },
       { name: "TailwindCss", color: "danger" },
     ],
+    category: "professional",
     ghLink: "https://github.com/AzisWh/Choolifah-Intern-Course",
     demoLink: "#",
   },
@@ -95,6 +147,7 @@ const WebsiteProjectsData = [
       { name: "Bootstrap", color: "danger" },
     ],
     ghLink: "#",
+    category: "freelance",
     demoLink: "https://inraga.id/",
   },
   {
@@ -107,33 +160,9 @@ const WebsiteProjectsData = [
       { name: "MySql", color: "success" },
       { name: "Bootstrap", color: "danger" },
     ],
+    category: "freelance",
     ghLink: "https://github.com/AzisWh/matics_profile",
     demoLink: "#",
-  },
-  {
-    imgPath: jwtauth,
-    title: "ExpressJs Authentication API",
-    description:
-      "Developing a website for authentication with JWT Auth using ExpressJS as the backend and React for the frontend.",
-    tags: [
-      { name: "ReactJs", color: "primary" },
-      { name: "ExpressJs", color: "success" },
-      { name: "MySql", color: "danger" },
-      { name: "JWT", color: "info" },
-    ],
-    ghLink: "https://github.com/AzisWh/JWT-Auth-Website",
-    demoLink: "#",
-  },
-  {
-    imgPath: postman,
-    title: "Library System API ",
-    description:
-      "develop library system API with auth, borrow and return features.",
-    tags: [
-      { name: "Laravel", color: "primary" },
-      { name: "MySql", color: "success" },
-    ],
-    ghLink: "https://github.com/AzisWh/API-Perpus",
   },
   {
     imgPath: digitalist,
@@ -146,6 +175,7 @@ const WebsiteProjectsData = [
       { name: "Prismic", color: "danger" },
     ],
     ghLink: "https://github.com/raihanfaiq/digitalist",
+    category: "freelance",
     demoLink: "https://digitalist.vercel.app/",
   },
   {
@@ -156,6 +186,7 @@ const WebsiteProjectsData = [
       { name: "NextJs", color: "info" },
       { name: "Vercel", color: "success" },
     ],
+    category: "freelance",
     ghLink: "https://github.com/raihanfaiq/punggurbesar",
     demoLink: "https://punggurbesar-web.vercel.app/",
   },
@@ -170,6 +201,7 @@ const WebsiteProjectsData = [
       { name: "MySql", color: "success" },
       { name: "Bootstrap", color: "danger" },
     ],
+    category: "freelance",
     ghLink: "https://github.com/AzisWh/poliklinik",
     demoLink: "#",
   },
@@ -220,6 +252,7 @@ const UIUXProjectsData = [
     imgPath: pungguux,
     title: "Punggur Besar Profile UI/UX Design",
     description: "develop website design with team.",
+    category: "uiux",
     tags: [{ name: "Figma", color: "info" }],
     ghLink: "#",
     demoLink:
@@ -230,6 +263,7 @@ const UIUXProjectsData = [
     title: "ShibaLibs Mobile App UI Prototyping",
     description: "",
     tags: [{ name: "Figma", color: "info" }],
+    category: "uiux",
     ghLink: "#",
     demoLink:
       "https://www.figma.com/design/PwZVoFX1g2wc73NHcfyTMR/ShibaLibs?node-id=0-1&t=K4aijjWobCbNf5gT-1",
@@ -240,99 +274,62 @@ const UIUXProjectsData = [
     description: "",
     tags: [{ name: "Figma", color: "info" }],
     ghLink: "#",
+    category: "uiux",
     demoLink:
       "https://www.figma.com/design/MQBx4a7xj3XpjlSSGNCJ31/EqualHub-prototype?node-id=0-1&t=GQ4GJLMwr7Oxn68L-1",
   },
 ];
+
+const allProjects = [
+  ...ProffesionalProjectsData,
+  ...WebsiteProjectsData,
+  ...MobileAppProjects,
+  ...UIUXProjectsData,
+];
+
+const projectGroups = [
+  { title: "Professional Projects", category: "professional" },
+  { title: "Freelance Projects", category: "freelance" },
+  { title: "Personal & Learning Projects", category: null },
+  { title: "UI/UX Projects", category: "uiux" },
+].map((group) => ({
+  ...group,
+  projects: allProjects.filter((project) =>
+    group.category ? project.category === group.category : !project.category,
+  ),
+}));
 
 function Projects() {
   return (
     <Container fluid className="project-section">
       <Particle />
       <Container>
-        <p style={{ color: "white" }}>
-          Here are a few projects I've worked on recently and Production.
-        </p>
-        <h1 className="project-heading">
-          Professional<strong className="purple">Projects</strong>
-        </h1>
-
-        <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-          {ProffesionalProjectsData.map((project, index) => (
-            <Col key={index} md={6} className="project-card">
-              <ProjectCard
-                imgPath={project.imgPath}
-                title={project.title}
-                description={project.description}
-                tags={project.tags}
-                ghLink={project.ghLink}
-                demoLink={project.demoLink}
-              />
-            </Col>
-          ))}
-        </Row>
+        <p style={{ color: "white" }}>Projects I have worked on.</p>
       </Container>
-      <Container>
-        <p style={{ color: "white" }}>
-          Here are a few projects I've worked on recently and Production.
-        </p>
-        <h1 className="project-heading">
-          Website<strong className="purple">Projects</strong>
-        </h1>
-
-        <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-          {WebsiteProjectsData.map((project, index) => (
-            <Col key={index} md={6} className="project-card">
-              <ProjectCard
-                imgPath={project.imgPath}
-                title={project.title}
-                description={project.description}
-                tags={project.tags}
-                ghLink={project.ghLink}
-                demoLink={project.demoLink}
-              />
-            </Col>
-          ))}
-        </Row>
-      </Container>
-      <Container>
-        <h1 className="project-heading">
-          Mobile App <strong className="purple">Projects</strong>
-        </h1>
-        <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-          {MobileAppProjects.map((project, index) => (
-            <Col key={index} md={6} className="project-card">
-              <ProjectCard
-                imgPath={project.imgPath}
-                title={project.title}
-                description={project.description}
-                tags={project.tags}
-                ghLink={project.ghLink}
-                demoLink={project.demoLink}
-              />
-            </Col>
-          ))}
-        </Row>
-      </Container>
-      <Container>
-        <h1 className="project-heading">
-          UI UX <strong className="purple">Projects</strong>
-        </h1>
-        <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-          {UIUXProjectsData.map((project, index) => (
-            <Col key={index} md={6} className="project-card">
-              <ProjectCard
-                imgPath={project.imgPath}
-                title={project.title}
-                description={project.description}
-                tags={project.tags}
-                ghLink={project.ghLink}
-                demoLink={project.demoLink}
-              />
-            </Col>
-          ))}
-        </Row>
-      </Container>
+      {projectGroups.map((group) => (
+        <Container key={group.category || "unclassified"}>
+          <h1 className="project-heading">{group.title}</h1>
+          {group.category === null && (
+            <p className="project-classification-note">
+              Category unclear from the current project information. Assign each
+              project to Professional or Freelance in its data.
+            </p>
+          )}
+          {group.projects.length ? (
+            <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
+              {group.projects.map((project) => (
+                <Col key={project.title} md={6} className="project-card">
+                  <ProjectCard {...project} />
+                </Col>
+              ))}
+            </Row>
+          ) : (
+            <p className="project-classification-note">
+              No projects are currently marked in this group.
+            </p>
+          )}
+        </Container>
+      ))}
     </Container>
   );
 }

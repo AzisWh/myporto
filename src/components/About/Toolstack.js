@@ -3,10 +3,7 @@ import { Col, Row } from 'react-bootstrap';
 import {
   SiVisualstudiocode,
   SiPostman,
-  SiSlack,
   SiVercel,
-  SiNetlify,
-  SiMacos,
   SiXampp,
 } from 'react-icons/si';
 import { FaFigma } from 'react-icons/fa';

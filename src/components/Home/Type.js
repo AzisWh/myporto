@@ -5,7 +5,7 @@ function Type() {
   return (
     <Typewriter
       options={{
-        strings: ['Software Engineer', 'UI/UX Design'],
+        strings: ['Web Frontend', 'Mobile Frontend'],
         autoStart: true,
         loop: true,
         deleteSpeed: 50,

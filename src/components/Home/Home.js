@@ -1,10 +1,13 @@
-import React from 'react';
-import { Container, Row, Col } from 'react-bootstrap';
-import profile from '../../Assets/profile.png';
-import Particle from '../Particle';
-import Home2 from './Home2';
-import Type from './Type';
-import profilenew from '../../Assets/cto.jpeg';
+import React from "react";
+import { Container, Row, Col } from "react-bootstrap";
+import profile from "../../Assets/cto.jpeg";
+import Particle from "../Particle";
+import Techstack from "../About/Techstack";
+import Toolstack from "../About/Toolstack";
+import Home2 from "./Home2";
+import Type from "./Type";
+import Resume from "../Resume/ResumeNew";
+import ContactForm from "./ContactForm";
 
 function Home() {
   return (
@@ -12,10 +15,10 @@ function Home() {
       <Container fluid className="home-section" id="home">
         <Particle />
         <Container className="home-content">
-          <Row>
+          <Row className="align-items-center">
             <Col md={7} className="home-header">
               <h1 style={{ paddingBottom: 15 }} className="heading">
-                Hi There!{' '}
+                Hi There!{" "}
                 <span className="wave" role="img" aria-labelledby="wave">
                   👋🏻
                 </span>
@@ -24,28 +27,51 @@ function Home() {
               <h1 className="heading-name">
                 I'M
                 <strong className="main-name">
-                  {' '}
+                  {" "}
                   Hibatul Azis Anshari Wihasto
                 </strong>
               </h1>
 
-              <div style={{ padding: 50, textAlign: 'left' }}>
+              <p className="home-intro-copy">
+                Frontend engineer focused on web and mobile, with 3 years of
+                professional experience.
+              </p>
+              <div className="home-typewriter">
                 <Type />
               </div>
             </Col>
-
-            <Col md={5} style={{ paddingBottom: 10 }}>
+            <Col md={5} className="home-profile-column text-center">
               <img
-                src={profilenew}
-                alt="home pic"
-                className="img-fluid "
-                style={{ maxHeight: '500px' }}
+                src={profile}
+                alt="Hibatul Azis Anshari Wihasto"
+                className="img-fluid home-profile-image"
               />
             </Col>
           </Row>
         </Container>
       </Container>
+
+      <Container
+        fluid
+        className="about-section home-tech-section"
+        id="tech-stack"
+      >
+        <Container>
+          <h1 className="project-heading text-center">
+            Tech <strong className="purple">I Use</strong>
+          </h1>
+          <Techstack />
+          <h2 className="project-heading text-center">
+            <strong className="purple">Tools</strong> I Use
+          </h2>
+          <Toolstack />
+        </Container>
+      </Container>
+
+      <Resume />
+
       <Home2 />
+      <ContactForm />
     </section>
   );
 }
