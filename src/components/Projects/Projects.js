@@ -117,6 +117,7 @@ const WebsiteProjectsData = [
       { name: "Bootstrap", color: "danger" },
       { name: "Geo Location", color: "info" },
     ],
+    category: "freelance",
     ghLink: "https://github.com/AzisWh/duds-absensi",
     demoLink: "#",
   },
