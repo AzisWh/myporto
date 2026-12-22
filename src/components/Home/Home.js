@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import profile from "../../Assets/cto.jpeg";
+import profile from "../../Assets/profile-photo.jpg";
 import Particle from "../Particle";
 import Techstack from "../About/Techstack";
 import Toolstack from "../About/Toolstack";
@@ -48,6 +48,9 @@ function Home() {
               <img
                 src={profile}
                 alt="Hibatul Azis Anshari Wihasto"
+                width={1086}
+                height={1448}
+                fetchpriority="high"
                 className="img-fluid home-profile-image"
               />
             </Col>
