@@ -2,6 +2,7 @@ import React from "react";
 import { Modal } from "react-bootstrap";
 import { AiFillGithub, AiOutlineCheckCircle, AiOutlineClose } from "react-icons/ai";
 import { FiExternalLink } from "react-icons/fi";
+import { getValidDemoLinks, getValidGithubLink } from "./projectLinks";
 
 const CATEGORY_LABELS = {
   professional: "Professional",
@@ -19,8 +20,8 @@ function ProjectDetailModal({ show, onHide, project }) {
   const projectCode = project.projectNumber
     ? `PROJECT ${String(project.projectNumber).padStart(2, "0")}`
     : "PROJECT";
-  const hasGithub = Boolean(project.ghLink && project.ghLink !== "#");
-  const hasDemo = Boolean(project.demoLink && project.demoLink !== "#");
+  const ghLink = getValidGithubLink(project);
+  const demoLinks = getValidDemoLinks(project);
   const hasFeatures = Array.isArray(project.keyFeatures) && project.keyFeatures.length > 0;
   const hasTags = Array.isArray(project.tags) && project.tags.length > 0;
 
@@ -84,7 +85,7 @@ function ProjectDetailModal({ show, onHide, project }) {
         </div>
 
         {hasFeatures && (
-          <div className="project-detail-section">
+          <div className="project-detail-section project-detail-section-last">
             <span className="project-detail-section-label">KEY FEATURES</span>
             <ul className="project-detail-features-grid">
               {project.keyFeatures.map((feature, index) => (
@@ -99,34 +100,35 @@ function ProjectDetailModal({ show, onHide, project }) {
             </ul>
           </div>
         )}
-
-        {(hasGithub || hasDemo) && (
-          <div className="project-detail-actions">
-            {hasGithub && (
-              <a
-                href={project.ghLink}
-                target="_blank"
-                rel="noreferrer"
-                className="btn project-action-btn project-action-btn-secondary"
-              >
-                <AiFillGithub aria-hidden="true" />
-                <span>GitHub</span>
-              </a>
-            )}
-            {hasDemo && (
-              <a
-                href={project.demoLink}
-                target="_blank"
-                rel="noreferrer"
-                className="btn project-action-btn project-action-btn-demo"
-              >
-                <FiExternalLink aria-hidden="true" />
-                <span>Live Demo</span>
-              </a>
-            )}
-          </div>
-        )}
       </Modal.Body>
+
+      {(ghLink || demoLinks.length > 0) && (
+        <div className="project-detail-actions">
+          {ghLink && (
+            <a
+              href={ghLink}
+              target="_blank"
+              rel="noreferrer"
+              className="btn project-action-btn project-action-btn-secondary"
+            >
+              <AiFillGithub aria-hidden="true" />
+              <span>GitHub</span>
+            </a>
+          )}
+          {demoLinks.map((demo, index) => (
+            <a
+              key={`${demo.label}-${index}`}
+              href={demo.url}
+              target="_blank"
+              rel="noreferrer"
+              className="btn project-action-btn project-action-btn-demo"
+            >
+              <FiExternalLink aria-hidden="true" />
+              <span>{demo.label}</span>
+            </a>
+          ))}
+        </div>
+      )}
     </Modal>
   );
 }

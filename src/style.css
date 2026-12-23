@@ -641,6 +641,10 @@ button:focus {
   margin-bottom: 1.5rem;
 }
 
+.project-detail-section-last {
+  margin-bottom: 0;
+}
+
 .project-detail-overview {
   margin: 0;
   font-size: 1rem;
@@ -677,8 +681,9 @@ button:focus {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  padding-top: 1.25rem;
+  padding: 1.1rem 2rem 1.35rem;
   border-top: 1px solid rgba(126, 104, 168, 0.35);
+  background-color: #181526;
 }
 
 @media (max-width: 767px) {
@@ -692,6 +697,10 @@ button:focus {
 
   .project-detail-body {
     padding: 1.25rem !important;
+  }
+
+  .project-detail-actions {
+    padding: 1rem 1.25rem 1.15rem;
   }
 
   .project-detail-info-grid,

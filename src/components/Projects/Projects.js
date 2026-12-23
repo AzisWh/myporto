@@ -367,8 +367,11 @@ const MobileAppProjects = [
       { name: "MapLibre GL JS", color: "info" },
     ],
     category: "personal",
-    ghLink: "",
-    demoLink: "",
+    ghLink: "https://github.com/AzisWh/Awurmlayu",
+    demoLinks: [
+      { label: "Admin Web Demo", url: "https://awurmlayu.vercel.app/login" },
+      { label: "Mobile APK", url: "" },
+    ],
   },
   {
     imgPath: flutter,

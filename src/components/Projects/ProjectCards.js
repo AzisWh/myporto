@@ -3,10 +3,11 @@ import Card from "react-bootstrap/Card";
 import { Row, Col } from "react-bootstrap";
 import { AiFillGithub } from "react-icons/ai";
 import { FiExternalLink, FiZoomIn } from "react-icons/fi";
+import { getValidDemoLinks, getValidGithubLink } from "./projectLinks";
 
 function ProjectCards(props) {
-  const hasGithub = Boolean(props.ghLink && props.ghLink !== "#");
-  const hasDemo = Boolean(props.demoLink && props.demoLink !== "#");
+  const ghLink = getValidGithubLink(props);
+  const demoLinks = getValidDemoLinks(props);
 
   return (
     <Card className="project-card-view" style={{ backgroundColor: "#1e1e2f", color: "#ffffff" }}>
@@ -46,9 +47,9 @@ function ProjectCards(props) {
               >
                 View Detail
               </button>
-              {hasGithub && (
+              {ghLink && (
                 <a
-                  href={props.ghLink}
+                  href={ghLink}
                   target="_blank"
                   rel="noreferrer"
                   className="btn project-action-btn project-action-btn-secondary"
@@ -57,17 +58,18 @@ function ProjectCards(props) {
                   <span>GitHub</span>
                 </a>
               )}
-              {hasDemo && (
+              {demoLinks.map((demo, index) => (
                 <a
-                  href={props.demoLink}
+                  key={`${demo.label}-${index}`}
+                  href={demo.url}
                   target="_blank"
                   rel="noreferrer"
                   className="btn project-action-btn project-action-btn-demo"
                 >
                   <FiExternalLink aria-hidden="true" />
-                  <span>Live Demo</span>
+                  <span>{demo.label}</span>
                 </a>
-              )}
+              ))}
             </div>
           </Col>
         </Row>
