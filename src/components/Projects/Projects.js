@@ -370,7 +370,10 @@ const MobileAppProjects = [
     ghLink: "https://github.com/AzisWh/Awurmlayu",
     demoLinks: [
       { label: "Admin Web Demo", url: "https://awurmlayu.vercel.app/login" },
-      { label: "Mobile APK", url: "" },
+      {
+        label: "Download Mobile App",
+        url: "https://drive.google.com/drive/folders/1PtclBZPKmk9-auVyHd_Mrgvdlf0Ypt8j?usp=drive_link",
+      },
     ],
   },
   {
